@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I’m Youssef  
 
-<!--
-**youssef-wael202/youssef-wael202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Header](https://img.shields.io/badge/Backend%20Developer-Beginner-green?style=for-the-badge&logo=python)  
+![Profile Views](https://komarev.com/ghpvc/?username=youssef-wael202&color=blue)  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me  
+- 🌱 Currently learning **Backend Development** with Python  
+- 🛠️ Exploring **Data Structures & Algorithms**  
+- 🎯 Goal: Build strong foundations before diving into frameworks like **Flask** & **Django**  
+- 📚 Consistent learner, curious about **how things work under the hood**  
+
+---
+
+## 📈 GitHub Stats  
+![Youssef's GitHub stats](https://github-readme-stats.vercel.app/api?username=youssef-wael202&show_icons=true&theme=tokyonight)  
+
+![GitHub Streak](https://streak-stats.demolab.com?user=youssef-wael202&theme=tokyonight&hide_border=true)  
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-wael202&layout=compact&theme=tokyonight)  
+
+---
+
+## 🚀 What’s Next  
+- Build small **APIs & projects** with Python  
+- Learn **Flask / Django** for backend development  
+- Contribute to beginner-friendly open source  
+
+---
+
+✨ *I’m just starting, but every commit counts. Let’s connect and grow together!*  
+
