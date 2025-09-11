@@ -29,5 +29,12 @@
 
 ---
 
+## 📌 Connect with Me  
+- GitHub: [youssef-wael202](https://github.com/youssef-wael202)  
+- LinkedIn: [youssef-wael](https://www.linkedin.com/in/youssef-wael-yun)  
+
+
+---
+
 ✨ *I’m just starting, but every commit counts. Let’s connect and grow together!*  
 
